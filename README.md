@@ -1,1 +1,2 @@
-# Object_Or_Game
+# Object_Oriented_Game
+## Made by Charlotte Tatalovic
