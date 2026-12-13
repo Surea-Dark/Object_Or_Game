@@ -30,7 +30,6 @@ class tile {
         if (timer > entertime){
             vel.y = constrain(vel.y + acc.y,0,7);
             pos.add(vel);
-            println(timer + " " + vel);
             if (pos.y > height + 50) {
                 dead = true;
             }
@@ -55,6 +54,8 @@ class tile {
         } else if (linenum == 4 && keyCode == RIGHT && dist((width/6)*5,275,pos.x,pos.y) < 50) {
             dead = true;
             return int(50 - dist((width/6)*5,275,pos.x,pos.y));
-        } else {return 0;}
+        } else {
+            return 0;
+        }
     }
 }

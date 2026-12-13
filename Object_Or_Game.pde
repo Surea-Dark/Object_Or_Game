@@ -11,6 +11,7 @@ String text1 = "test1";
 String text2 = "test2";
 boolean gameon = false;
 int timer = 0;
+int score = 0;
 
 void setup() {
     size(400,400);
@@ -27,8 +28,10 @@ void draw() {
         background(0);
         text1 = "";
         text2 = "";
-        fill(200);
         noStroke();
+        fill(94, 51, 143);
+        rect(0,200,400,400);
+        fill(200);
         rect(0,300,400,250);
         stroke(253,0,0);
         strokeWeight(2);
@@ -43,6 +46,7 @@ void draw() {
             if (tiles.get(item).dead) {tiles.remove(item);}
         }
         timer++;
+        println(score);
     } else {
         background(255);
         fill(200,20,20);
@@ -74,6 +78,6 @@ void mousePressed()  {
 
 void keyPressed() {
     for (int item = 0; item < tiles.size(); item++) {
-        tiles.get(item).hit();
+        score += tiles.get(item).hit();
     }
 }
