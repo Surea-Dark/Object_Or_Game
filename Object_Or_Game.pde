@@ -28,14 +28,6 @@ void draw() {
         stroke(253,0,0);
         strokeWeight(2);
         line(0,275,400,275);
-
-
-
-
-
-
-
-
     } else {
         fill(200,20,20);
         textsize1 = 50;
@@ -43,7 +35,7 @@ void draw() {
         textpos1.set(200,100);
         textpos2.set(200,257);
         text1 = "Music Mayhem";
-        text2 = "Play?\n\nUse WASD or Arrow keys to hit the notes\nHit the notes on the red line to score\nthe most points";
+        text2 = "Play?\n\nUse Arrow keys to hit the notes\nHit the notes on the red line to score\nthe most points";
         rect(150,250,250,280);
     }
     
