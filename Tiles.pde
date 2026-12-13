@@ -41,4 +41,20 @@ class tile {
         imageMode(CENTER);
         image(note,pos.x,pos.y,32*2,32*2);
     }
+
+    int hit() {
+        if (linenum == 1 && keyCode == LEFT && dist((width/6),275,pos.x,pos.y) < 50) {
+            dead = true;
+            return int(50 - dist((width/6),275,pos.x,pos.y));
+        } else if (linenum == 2 && keyCode == UP && dist((width/6)*2,275,pos.x,pos.y) < 50) {
+            dead = true;
+            return int(50 - dist((width/6)*2,275,pos.x,pos.y));
+        } else if (linenum == 3 && keyCode == DOWN && dist((width/6)*4,275,pos.x,pos.y) < 50) {
+            dead = true;
+            return int(50 - dist((width/6)*4,275,pos.x,pos.y));
+        } else if (linenum == 4 && keyCode == RIGHT && dist((width/6)*5,275,pos.x,pos.y) < 50) {
+            dead = true;
+            return int(50 - dist((width/6)*5,275,pos.x,pos.y));
+        } else {return 0;}
+    }
 }

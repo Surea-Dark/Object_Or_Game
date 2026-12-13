@@ -71,3 +71,9 @@ void mousePressed()  {
         gameon = true;
     }
 }
+
+void keyPressed() {
+    for (int item = 0; item < tiles.size(); item++) {
+        tiles.get(item).hit();
+    }
+}
