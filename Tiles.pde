@@ -6,6 +6,7 @@ class tile {
     boolean dead;
     PImage note;
     int linenum;
+    // initializing all of the variables
     tile(int time, int line, PImage line1, PImage line2, PImage line3, PImage line4) {
         if (line == 1) {
             pos = new PVector((width/6),-30);
@@ -25,7 +26,7 @@ class tile {
         vel= new PVector(0,0);
         acc = new PVector(0,0.1);
     }
-
+    // moven the blocks when the time is right
     void move(int timer) {
         if (timer > entertime){
             vel.y = constrain(vel.y + acc.y,0,7);
@@ -35,7 +36,7 @@ class tile {
             }
         }
     }
-
+    // displaying the shtuff
     void display() {
         imageMode(CENTER);
         image(note,pos.x,pos.y,32*2,32*2);
